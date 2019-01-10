@@ -1,10 +1,15 @@
 # **Spring Boot Demo**
 ## 1.项目初始化（使用IntelliJ IDEA软件）
-* （1）使用IntelliJ IDEA创建一个项目（Spring Initialer），详情在网上找了一篇博客：[创建Spring Boot项目](https://blog.csdn.net/wuyinlei/article/details/79227962)
-* （2）创建数据库（）
-* （3）使用mybatis-generator自动生成代码工具
 
-    <!-- mybatis generator 自动生成代码插件 -->
+（1）使用IntelliJ IDEA创建一个项目（Spring Initialer），详情在网上找了一篇博客：[创建Spring Boot项目](https://blog.csdn.net/wuyinlei/article/details/79227962)
+
+（2）创建数据库（）
+
+（3）使用mybatis-generator自动生成代码工具
+
+* 在pom.xml文件中<plugins>标签中添加下面的代码
+
+            <!-- mybatis generator 自动生成代码插件 -->
             <plugin>
                 <groupId>org.mybatis.generator</groupId>
                 <artifactId>mybatis-generator-maven-plugin</artifactId>
@@ -16,4 +21,4 @@
                 </configuration>
             </plugin>
 
-
+* 在resources目录下面创建generator一个文件夹，创建一个generatorConfig文件
