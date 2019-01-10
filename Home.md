@@ -21,4 +21,4 @@
                 </configuration>
             </plugin>
 
-* 在resources目录下面创建generator一个文件夹，创建一个generatorConfig文件
+* 在resources目录下面创建generator一个文件夹，[generatorConfig.xml配置文件](https://github.com/javJoker/springBootDemo/wiki/generatorConfiguration.xml%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
