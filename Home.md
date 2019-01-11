@@ -25,4 +25,4 @@
 * 在idea中运行maven configurations,在command line行中写：mybatis-generator:generate -e
 
 ## 2.日志配置（Logback）
-## 3.数据库连接池配置（Druid）
+## 3.数据库连接池配置（Druid）[Druid 配置](https://github.com/alibaba/druid/tree/master/druid-spring-boot-starter)
