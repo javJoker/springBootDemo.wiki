@@ -32,4 +32,5 @@
 
 ## 4.配置freemarker模板
 
+[Freemarker配置详情](https://github.com/javJoker/springBootDemo/wiki/Freemark%E9%85%8D%E7%BD%AE)
 
