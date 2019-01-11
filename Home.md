@@ -29,3 +29,7 @@
 ## 3.数据库连接池配置（Druid）
 
 [Druid 配置](https://github.com/alibaba/druid/tree/master/druid-spring-boot-starter)
+
+## 4.配置freemarker模板
+
+
