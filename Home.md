@@ -34,3 +34,6 @@
 
 [Freemarker配置详情](https://github.com/javJoker/springBootDemo/wiki/Freemark%E9%85%8D%E7%BD%AE)
 
+## 5.缓存配置（这里使用Redis）
+
+spring boot 1.x 版本和2.x版本关于redis配置是不同的 ，[Spring Boot Redis 配置](https://www.cnblogs.com/antball/p/9239663.html)
